@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { roleLabel, roleNav, type Role } from "@/lib/roles";
 import { LogoutButton } from "./LogoutButton";
+import { AiDrawer } from "@/components/ai/AiDrawer";
 
 interface Props {
   role: Role;
@@ -45,6 +46,7 @@ export function DashboardShell({ role, name, children }: Props) {
         <main id="main" className="p-6">
           {children}
         </main>
+      <AiDrawer /> 
       </div>
     </div>
   );
