@@ -1,5 +1,8 @@
 # Assessment 01: Frontend Architecture
 
+**Live demo:** https://zaidi-worksphere-web.vercel.app
+**API health:** https://zaidi-worksphere-api.vercel.app/health
+
 ## Goal
 Responsive Next.js App Router app with role-specific layouts, protected pages,
 reusable forms, accessible navigation, and an AI-assisted UX extension.
@@ -35,9 +38,17 @@ reusable forms, accessible navigation, and an AI-assisted UX extension.
 | Authorization / boundary | 401, 403, AI 401, tenant isolation | wrong credentials |
 | Failure path | wrong password, safe 404 | server down, AI provider down, AI disabled |
 
+Backend: 11 tests. Frontend: 6 tests. All passing.
+
+## Deployment (demo)
+- Two Vercel projects from one repo: `backend` (Express) and `frontend` (Next.js).
+- The frontend uses `API_URL` to reach the API. `JWT_SECRET` is set only in Vercel, never committed.
+- This is a demo deployment for Assessment 01. Full production hosting is covered in Assessment 14.
+
 ## Known limitations
 - No database; users and records are in memory.
 - No refresh tokens or revocation (Assessment 04).
 - Feedback and chat history are not persisted.
+- Users can rate an AI answer (thumbs up/down) but cannot correct it yet.
 - AI is not connected to a real model.
 - Auditor role is not part of Assessment 01 layouts.

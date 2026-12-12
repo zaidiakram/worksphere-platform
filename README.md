@@ -9,7 +9,7 @@ This repository currently covers **Assessment 01: Frontend architecture** (with 
 ## Structure
 - `frontend/`: Next.js (App Router, TypeScript, Tailwind)
 - `backend/`: Express API (TypeScript)
-- `docs/`: documentation (`assessment-01.md`, document and screenshots PDFs)
+- `docs/`: design notes (`assessment-01.md`)
 
 ## Prerequisites
 - Node.js 22 or newer, npm, Git
@@ -57,7 +57,7 @@ These are synthetic demo users. Do not use real personal data.
 - Protected pages in three layers: `proxy.ts` (cookie check), role layout (`requireRole` asks the backend), Express `requireAuth` / `requireRole` (real enforcement, 401/403)
 - Server components for layouts and dashboards; client components for `LoginForm`, `LogoutButton`, `AiDrawer`
 - Reusable, accessible `FormField` with Zod + react-hook-form validation
-- Accessible navigation: skip link, labelled `nav`, semantic landmarks, `role="alert"` errors
+- Accessible navigation: skip link, labelled nav, semantic landmarks, `role="alert"` errors
 - Responsive layout: navigation on top for small screens, sidebar from `md`
 - Safe errors: generic messages with `requestId`, no stack traces
 - AI assistant drawer (mocked): streaming answers, loading/error states, cancel, history, source references, thumbs up/down, disable flag
@@ -86,7 +86,8 @@ These are synthetic demo users. Do not use real personal data.
 - No database; users and AI records are in memory.
 - No refresh tokens or revocation yet (Assessment 04).
 - AI feedback and chat history are not stored.
+- Users can rate an AI answer (thumbs up/down) but cannot correct it yet.
 - AI is not connected to a real model, so there are no prompt templates.
 - Auditor role has no layout in this assessment.
 
-See [`docs/assessment-01.md`](docs/assessment-01.md) for design decisions.
+See `docs/assessment-01.md` for design decisions.
