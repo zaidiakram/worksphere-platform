@@ -23,4 +23,8 @@ export function createApp() {
   app.use((_req, res) => sendError(res, 404, "NOT_FOUND", "Route not found."));
   app.use(errorHandler);
   return app;
+  
 }
+
+
+export default createApp();
